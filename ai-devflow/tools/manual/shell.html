@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="color-scheme" content="light">
+<title>快速上手 | AI DevFlow 中文手册</title>
+<style>
+%%CSS%%
+</style>
+</head>
+<body>
+<svg class="sprites" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+  <symbol id="brand" viewBox="0 0 36 36"><path d="M2 8.7 17.8 1 34 8.7 17.8 16.5Z" fill="#2158e6"/><path d="m2 13 15.8 7.8L34 13v5.6l-16.2 8L2 18.6Z" fill="#122c66"/><path d="m2 22.6 15.8 7.8L34 22.6V28l-16.2 8L2 28Z" fill="#259fcd"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.7"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
+  <symbol id="flows" viewBox="0 0 24 24"><rect x="3" y="3" width="6.5" height="6.5" rx="1.5"/><rect x="14.5" y="14.5" width="6.5" height="6.5" rx="1.5"/><path d="M6.25 9.5V15q0 2.75 2.75 2.75h5.5M15 6h5v5m0-5-7 7"/></symbol>
+  <symbol id="prompts" viewBox="0 0 24 24"><path d="M4 19v-2a2.5 2.5 0 0 1-1.5-2.5v-8A2.5 2.5 0 0 1 5 4h14a2.5 2.5 0 0 1 2.5 2.5v8A2.5 2.5 0 0 1 19 17h-9l-6 4Z"/><path d="M7.5 9H16m-8.5 4H13"/></symbol>
+  <symbol id="sop" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2.5"/><rect x="9" y="2" width="6" height="4" rx="1" fill="#fff"/><path d="m8 11 1 1 2-2m2 1h3m-8 5 1 1 2-2m2 1h3"/></symbol>
+  <symbol id="decisions" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5"/><path d="M3 9h18M3 15h18M9 9v12"/></symbol>
+  <symbol id="learn" viewBox="0 0 24 24"><path d="M12 6c-2.5-2-5.5-2.5-10-2v15q6-1.4 10 1.5Q16 17.6 22 19V4c-4-.5-7.5 0-10 2Zm0 0v14"/></symbol>
+  <symbol id="files" viewBox="0 0 24 24"><path d="M21 9H3v10q0 1.5 1.5 1.5h15Q21 20.5 21 19V8a2 2 0 0 0-2-2h-7l-2.5-3H5a2 2 0 0 0-2 2v5"/></symbol>
+  <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15.5 15.5 5 5"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2.5"/><path d="M15 5V4a1.3 1.3 0 0 0-1-1H5a2 2 0 0 0-2 2v9q0 1.5 2 1.5"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="ext" viewBox="0 0 24 24"><path d="M6 18 18 6H8m10 0v10"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V9a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v8h-3M6 13h12v8H6zm11-2.5h1"/></symbol>
+  <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.5"/></symbol>
+  <symbol id="screen" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol>
+</defs>
+</svg>
+<a class="skip" href="#content">跳到正文</a>
+<div id="app">
+<aside id="sidebar" aria-label="手册导航">
+  <a class="logo" href="#home"><svg aria-hidden="true"><use href="#brand"/></svg>AI DevFlow</a>
+  <button class="square mobile" id="fold" aria-label="收起导航"><svg class="i" aria-hidden="true"><use href="#close"/></svg></button>
+  <nav aria-label="主导航"></nav>
+  <div class="version"><svg class="i" aria-hidden="true"><use href="#screen"/></svg> 离线手册 <span>v%%VERSION%%</span></div>
+</aside>
+<button type="button" id="veil" aria-label="关闭菜单" tabindex="-1"></button>
+<div id="work">
+  <header id="top">
+    <div class="bar">
+      <button class="square mobile" id="unfold" aria-label="展开导航" aria-controls="sidebar" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#menu"/></svg></button>
+      <div class="crumb"><a href="#home"><span class="wide">使用手册</span><span class="mobile">AI DevFlow</span></a><svg class="i" aria-hidden="true"><use href="#right"/></svg><strong></strong></div>
+      <button class="search-open" id="goSearch" aria-label="搜索全部内容" aria-keyshortcuts="/ Control+k Meta+k"><svg class="i" aria-hidden="true"><use href="#find"/></svg><span class="wide">搜索全部内容</span><kbd class="wide">/</kbd></button>
+      <button class="square wide" id="printPage" aria-label="打印当前页" title="打印当前页"><svg class="i" aria-hidden="true"><use href="#print"/></svg></button>
+    </div>
+  </header>
+  <main id="content" tabindex="-1">
+    <section id="hello">
+      <div class="hero">
+        <div>
+          <h1>快速上手</h1>
+          <p>把开发目标拆成任务，逐项核对结果。<br>先试两条本地命令，再让 AI 只读分析一个项目。</p>
+        </div>
+        <svg class="hero-art" viewBox="0 0 350 178" fill="none" aria-hidden="true">
+          <defs>
+            <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".8" fill="#7e9ece"/></pattern>
+            <radialGradient id="glow"><stop offset="0" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+            <mask id="fade"><ellipse cx="181" cy="92" rx="183" ry="96" fill="url(#glow)"/></mask>
+            <linearGradient id="blue" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#76aaff"/><stop offset=".65" stop-color="#275ff2"/><stop offset="1" stop-color="#1848e4"/></linearGradient>
+            <linearGradient id="ice" x1="0" y1=".8" x2="1" y2=".3"><stop stop-color="#92e3fa"/><stop offset="1" stop-color="#e9f6ff"/></linearGradient>
+            <g id="plus"><path d="M-4 0h8M0-4v8" stroke="#729bdd" stroke-width="1.3"/></g>
+            <g id="tile" stroke-linejoin="round" stroke-width="1.35">
+              <path d="m-70 0 70 30 70-30v6q0 3-4 5L6 40q-6 3-12 0l-60-29q-4-2-4-5Z" fill="currentColor"/>
+              <path d="M-66-4-6-33q6-3 12 0L66-4q8 4 0 8L6 33q-6 3-12 0L-66 4q-8-4 0-8Z"/>
+            </g>
+          </defs>
+          <rect width="350" height="178" fill="url(#dots)" mask="url(#fade)"/>
+          <g stroke="#709ad5" stroke-width="1.1" stroke-linecap="round">
+            <path d="m40 87 149 73 120-58m-240 18 168-81M95 27l191 92" stroke-dasharray="2 5"/>
+            <path d="m97 78-19 9H47m158 18 47 23h38M238 66l35-17h28"/>
+            <circle cx="47" cy="87" r="3.8" fill="#c8f3ff"/><circle cx="293" cy="128" r="3.8" fill="white"/><circle cx="301" cy="49" r="3.8" fill="#4273fa"/>
+          </g>
+          <use href="#plus" x="87" y="40"/><use href="#plus" x="64" y="119"/><use href="#plus" x="268" y="89"/><use href="#plus" x="228" y="150"/>
+          <g transform="translate(176 55)">
+            <path d="m-76 70 76-36 76 36-76 37Z" fill="#e6efff"/>
+            <use href="#tile" y="59" fill="url(#ice)" color="#9edbf8" stroke="#468fc8"/>
+            <use href="#tile" y="30" fill="white" color="#bbd1ff" stroke="#5482e9"/>
+            <path d="M-70 9v21m140-21v21m0 9v21M-70 39v21M0 42v21m0 9v20" stroke="#5882e5" stroke-dasharray="2 3"/>
+            <use href="#tile" fill="url(#blue)" color="#1239ae" stroke="#164add"/>
+            <g transform="matrix(1 .49 -1 .49 0 -1)" stroke="white" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+              <path d="m-17-11 11 11-11 11M2 11h18"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <ol class="steps">
+        <li>
+          <h2>在解压后的根目录打开终端</h2>
+          <p>在 Windows 中，打开同时含有 <code>START.html</code> 和 <code>devflow.py</code> 的文件夹。在地址栏输入 <code>powershell</code>，按回车。命令需要 Python 3.9 或更高版本，只用标准库。</p>
+        </li>
+        <li>
+          <h2>检查环境，试一条任务</h2>
+          <p>在刚打开的终端中逐条运行，每条命令后按回车。</p>
+          <div class="terminal">
+            <div class="line"><code>python -B devflow.py doctor</code><button class="copy" aria-label="复制环境检查命令">复制</button></div>
+            <div class="line"><code>python -B devflow.py route "继续开发"</code><button class="copy" aria-label="复制任务路由命令">复制</button></div>
+          </div>
+          <p><code>doctor</code> 列出 Python 版本和可找到的工具。第二条应建议用 <code>resume</code> 恢复进度，<code>executed: false</code> 表示只给建议，没有开始开发。</p>
+        </li>
+        <li>
+          <h2>在项目会话里让 AI 只读分析</h2>
+          <p>无需安装技能。在目标项目中打开 Codex，确认它能读取<a href="skills/dev-flow/SKILL.md" target="_blank" rel="noopener">技能入口</a>。复制下面这段话，把方括号部分换成工具包的完整目录，再发给 AI。</p>
+          <div class="starter">
+            <pre>请先读取「[工具包根目录]/skills/dev-flow/SKILL.md」，按 analyze 模式只读分析当前项目。
+列出项目入口、已有测试、未提交的改动和建议的第一项任务。不要运行项目脚本、安装依赖、修改文件或更改 Git。</pre>
+            <button class="copy" aria-label="复制只读接管提示词">复制</button>
+          </div>
+          <p>收到分析后，先核对目录和已有改动，再决定下一步。遇到具体任务，可以从<a href="#prompts">提示词库</a>选一段合适的说明。</p>
+        </li>
+      </ol>
+      <div class="notice"><svg class="i" aria-hidden="true"><use href="#info"/></svg><p>本版仅在隔离环境验收，未安装到全局环境。全局配置变更需另行批准。可查阅<a href="#files/F03">验证报告</a>和<a href="#files/F04">安装预览</a>。</p></div>
+      <h2 class="next-title">接下来想做什么？</h2>
+      <div class="next">
+        <a href="#flows/W01">从想法开始做一个新项目<span>新项目工作流</span></a>
+        <a href="#prompts/P22">继续上次的工作<span>恢复执行提示词</span></a>
+        <a href="#learn/H01">学会判断一次保存是否可靠<span>笔记验收练习</span></a>
+      </div>
+    </section>
+    <section id="reader" hidden></section>
+    <noscript>请启用 JavaScript 使用检索与复制。也可以直接阅读 <a href="QUICKSTART.md">快速入门</a>、<a href="docs/workflows.md">工作流</a>、<a href="docs/prompts.md">提示词</a>、<a href="docs/engineering-sop.md">操作规程</a>、<a href="docs/decisions-matrix.md">决策矩阵</a>和<a href="docs/handbook.md">知识手册</a>。</noscript>
+  </main>
+</div>
+</div>
+<dialog id="searchDialog" aria-label="搜索全部内容">
+  <div class="findbar"><svg class="i" aria-hidden="true"><use href="#find"/></svg><input autofocus id="global" type="search" placeholder="搜索全部内容，如 Q37、暂停、验收" aria-label="搜索全部内容" autocomplete="off"><button class="square" id="closeSearch" aria-label="关闭搜索"><svg class="i" aria-hidden="true"><use href="#close"/></svg></button></div>
+  <div id="found"></div>
+</dialog>
+<dialog id="manualCopy" aria-labelledby="copyTitle">
+  <h2 id="copyTitle">请手动复制</h2>
+  <p>浏览器未能写入剪贴板。请复制下面的选中文本。</p>
+  <textarea aria-label="待复制内容" readonly></textarea>
+  <button class="filled">关闭</button>
+</dialog>
+<div id="message" role="status" aria-live="polite"></div>
+<button id="back" class="square" aria-label="回到页首" hidden><svg class="i" aria-hidden="true"><use href="#up"/></svg></button>
+<script type="application/json" id="dataset">%%DATA%%</script>
+<script>
+%%JS%%
+</script>
+</body>
+</html>

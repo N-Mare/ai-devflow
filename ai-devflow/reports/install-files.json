@@ -1,0 +1,313 @@
+{
+  "operation": "install",
+  "scope": "user",
+  "from": "",
+  "to": "1.0.0-rc.1",
+  "managed_before": 0,
+  "changes": [
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-architecture/SKILL.md",
+      "before": null,
+      "after": "36dffaa4eca676bd40890154a6423dfd17118866f7f8900c1c7a69086ee5fe89"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-context/SKILL.md",
+      "before": null,
+      "after": "cbc21ba21af677376ea75621b7cbaa18933bda3c474b3c0a4a9c96c502497e8c"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/SKILL.md",
+      "before": null,
+      "after": "96f05d928261df3f2992a691c1c612a85f5d3be9936d6535ee27a5ea3186da94"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/architecture/adr.md",
+      "before": null,
+      "after": "3986c1c35bd6ef4ec7e251efdb58895ffee60d0d686bb5abe8bc0427cfb868f5"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/architecture/overview.md",
+      "before": null,
+      "after": "f2eea10b2e8438cf01ba4318ddd43b725e9b1d00722958ed94853d36d0b417d1"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/deployment/release.md",
+      "before": null,
+      "after": "83fe18c9e75d11209e27e3ad2fadb26eea8c4ce61c83accd5c8304744225a442"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/design/flows.md",
+      "before": null,
+      "after": "dce477939a33aeba9d57ec66827c9e24da1af5d0b862a081b2602e0e4de7b032"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/memory/CONTEXT.md",
+      "before": null,
+      "after": "8dde831df0f9f434009dd31c140754d47a7b8d96ee2ee2c416ba3019f7783a6c"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/memory/MEMORY.md",
+      "before": null,
+      "after": "c8ab34734a1d79c899fa5250a0cbd2fe2ab3c39e8844f15b7f9282f0d22246d0"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/memory/gitignore",
+      "before": null,
+      "after": "e38de855983e5fb0e906a3d1712da9724340543dfe76e012f239f83fd79737ef"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/memory/handoff.md",
+      "before": null,
+      "after": "b621ebd1c2c99d38cbf496ee5c9821de0eea6e5de04e5a341494c5ad6749d001"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/memory/module-map.md",
+      "before": null,
+      "after": "422b3d1f398454f6e3706434d22f1275c04870251a1c4ff81eb461fc6228d676"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/operations/incident.md",
+      "before": null,
+      "after": "db728c331ee7c8c42c88086893626ba476ca778614560f89563144382fe7af32"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/operations/runbook.md",
+      "before": null,
+      "after": "6c04fe30abd4a6b2bcb973620f86b0c0030ff961c4ffcc79c9486b406199e89d"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/planning/agent-result.md",
+      "before": null,
+      "after": "e02f970c0c218abb553f6e70e9506eb4deb739cbd6f9cd3dfc2b967c6a0ed092"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/planning/approval.md",
+      "before": null,
+      "after": "52f243852a9192c746c9375362c61d74f240b3b4b476517fb4d85dfac2ef52e6"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/planning/roadmap.md",
+      "before": null,
+      "after": "b3f63e95890fe14da8bd66776742136198b29ddafd16a10974b7b52582fd6fa1"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/planning/task.md",
+      "before": null,
+      "after": "342f8ca787972916d301aa84bf1edd17b62914ee28490cadc119e2bef8faf857"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/project/AGENTS.md",
+      "before": null,
+      "after": "5a85479a9f2fb674f80963acee60d2f4543ced571ffefad617bcf1d4b7809fc7"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/requirements/change.md",
+      "before": null,
+      "after": "026d33f267cfedc3b738ce4b7b4511942499f734f049407cea719cf7dc3cd7d8"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/requirements/prd.md",
+      "before": null,
+      "after": "55d939fce7ba7cf37a012e5daad6283382f839980409e600ffda0bbfe9daa228"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/security/risk.md",
+      "before": null,
+      "after": "e95d69d678840de31951aa3c835b21099825d39fb419a1056c2d4b11632f9d56"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/testing/acceptance.md",
+      "before": null,
+      "after": "bb690b879f07519cce57551438fcc17cbfa692a01de49c4c603d823e80807e23"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/testing/defect.md",
+      "before": null,
+      "after": "53e415096a6f591caf89261a6353e99205ade648d52ac93c1ac5f5ba633cf14a"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/assets/templates/testing/review.md",
+      "before": null,
+      "after": "50dbdb6d39b5514e3af465f1df67d1d632ee82681f31821308d5b41f56ba96dc"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/references/approvals.md",
+      "before": null,
+      "after": "ab5b09514466499ff44d891ea2f86abf1407e4f285e3c2f9a7a57a65ed1947bb"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/references/compatibility.md",
+      "before": null,
+      "after": "5b1860cd7437d4cb0dee145092a2a4e1c47b07c85e5116bc287d5841b99de95c"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/references/orchestration.md",
+      "before": null,
+      "after": "fcd688ab182dca2c29e838d12c34b8c4f856f6e95c94a3bd7b2db3343b5c272c"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/references/tools.md",
+      "before": null,
+      "after": "c3d72a76410be570eb0e90a941b94aafb918669f5e04b50efa2a05b893072ca9"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/scripts/devflow.py",
+      "before": null,
+      "after": "80d28223ecfd353b8e9202ee7d796c90372225e94f8d14e46b9997143a9e92fb"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/scripts/flowstate.py",
+      "before": null,
+      "after": "a7a340bb1365881d5926b8c50f2fb1af8e355cf8bd19d212f9381f3c1f8d5ca3"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/scripts/foundation.py",
+      "before": null,
+      "after": "a86a6e59909fa58ab9502a44bf372219a8d0f56c8a44a9b9ee2a765b02861f53"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-flow/scripts/manage.py",
+      "before": null,
+      "after": "8680000332d61d0c3a2e46c44bd30e630ad6215b5121da4715ee150beb4fb752"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-git/SKILL.md",
+      "before": null,
+      "after": "1175c7b45a88a56d691d7e3875fc62252cfab52f9c91ea360e6d50cf08726ff1"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-implement/SKILL.md",
+      "before": null,
+      "after": "36c07841cb7be41fd2a7cf55f8cb3b8919047c49d5b2af02493e9a542919fe79"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-init/SKILL.md",
+      "before": null,
+      "after": "92678cbb4cc8fe438e73a4e21fb94debf77275f0c797acaadc4d390abd9d6d02"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-maintain/SKILL.md",
+      "before": null,
+      "after": "672edf5824a9f6cbbfe694ad8c50fcb04e349e86c412ad5e0aeaa3f5c7bbab9a"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-plan/SKILL.md",
+      "before": null,
+      "after": "77325887a77706e3ed9369e05de16d61dda6aa262366ef5d5db910162b6b360a"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-qa/SKILL.md",
+      "before": null,
+      "after": "c437c4f4eab1050a7cac426fef3c338dfc450704aaadb83d8e1deaa864a3f3b3"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-release/SKILL.md",
+      "before": null,
+      "after": "86e91707ac96699e9107087a03bd67ab4f71d8abc73f0e67e22a7029b26a58e9"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-requirements/SKILL.md",
+      "before": null,
+      "after": "fd005f4a8cd17cdd80021d4ae3835009705c445f89398e852759285a1c30cbce"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-review/SKILL.md",
+      "before": null,
+      "after": "5dc40e69f7dbf56c483a8f5622f25b6695acdcd67018424d1b898a19746ffaf2"
+    },
+    {
+      "operation": "add",
+      "file": ".agents/skills/dev-status/SKILL.md",
+      "before": null,
+      "after": "85dd30bb53b2a138bb89dde998c6ec6bc0228c236bd4d0af398d115d073d86c3"
+    },
+    {
+      "operation": "add",
+      "file": ".codex/agents/architect.toml",
+      "before": null,
+      "after": "8aa2723682d5e84403860f116b1cd3dd1b3767fdda21139b1d169c6599741d75"
+    },
+    {
+      "operation": "add",
+      "file": ".codex/agents/designer.toml",
+      "before": null,
+      "after": "7b3e2017bc5bf1c79ee19a827090d89606e70859c6ab0e482f26594ba470b042"
+    },
+    {
+      "operation": "add",
+      "file": ".codex/agents/developer.toml",
+      "before": null,
+      "after": "edadd241be3b819e732c4cfebeb6560852b36e5dbf99427e7fa4855f31e10a87"
+    },
+    {
+      "operation": "add",
+      "file": ".codex/agents/devops.toml",
+      "before": null,
+      "after": "20f3ea9773bd8f47c42dca1fbb1c961e534d6b41bbde316173966fe3a19fcf4a"
+    },
+    {
+      "operation": "add",
+      "file": ".codex/agents/product-manager.toml",
+      "before": null,
+      "after": "d4f9d0df3960893711df9b094c900dc55429afd8c8039c7093b7e3032f0eb802"
+    },
+    {
+      "operation": "add",
+      "file": ".codex/agents/qa-engineer.toml",
+      "before": null,
+      "after": "84f85dfe9057c3d3ba9547c51622b7303cea8bc6d07f43d5bd19880477486efc"
+    },
+    {
+      "operation": "add",
+      "file": ".codex/agents/reviewer.toml",
+      "before": null,
+      "after": "cacfe3f9b8d6ee9f3580d7e8eb7663c9fef0b7c21c9258af40d518fa67bd3150"
+    }
+  ],
+  "conflicts": [],
+  "config_edits": [],
+  "result": "PREVIEW",
+  "state_dir": ".codex/devflow-state"
+}

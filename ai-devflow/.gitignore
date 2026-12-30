@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+examples/notes/local-data/
+.devflow-managed/
+.ai/state/
+*.zip
+*.zip.sha256

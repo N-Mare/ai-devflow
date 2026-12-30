@@ -1,0 +1,122 @@
+AI DevFlow 1.0.0-rc.1   2026-12-30   Windows
+
+已去除个人目录、临时端口、测试快照编号。验收说明见 validation.md。
+
+
+---- tests ----
+test_acceptance_and_release_of_dependent_task (test_devflow.Project) ... ok
+test_checkpoint_content_hash (test_devflow.Project) ... ok
+test_detect_cycle_after_manual_edit (test_devflow.Project) ... ok
+test_explicit_modes_and_limits (test_devflow.Project) ... ok
+test_git_preserves_staged_and_untracked (test_devflow.Project) ... ok
+test_handoff_route_and_clear_status (test_devflow.Project) ... ok
+test_manual_memory_and_evidence_change (test_devflow.Project) ... ok
+test_missing_dependency_and_path_escape (test_devflow.Project) ... ok
+test_no_implicit_approval (test_devflow.Project) ... ok
+test_no_user_files_changed_on_init (test_devflow.Project) ... ok
+test_paused_does_not_finish (test_devflow.Project) ... ok
+test_read_only_route (test_devflow.Project) ... ok
+test_resource_contention_and_priority (test_devflow.Project) ... ok
+test_review_and_qa_gates (test_devflow.Project) ... ok
+test_conflict_and_unapproved (test_install.Lifecycle) ... ok
+test_full_lifecycle (test_install.Lifecycle) ... ok
+test_protect_after_install (test_install.Lifecycle) ... ok
+test_tampered_manifest (test_install.Lifecycle) ... ok
+test_changed_file_after_interruption (test_recovery.Recovery) ... ok
+test_no_tools (test_recovery.Recovery) ... ok
+test_partial_install (test_recovery.Recovery) ... ok
+test_partial_update (test_recovery.Recovery) ... ok
+test_personal_duplicates_in_isolated_home (test_recovery.Recovery) ... ok
+test_upgrade_and_exact_rollback (test_recovery.Recovery) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 46.830s
+
+OK
+
+---- organizer ----
+test_conflict_stops_before_first_move (test_organizer.TestOrganizerCommands) ... ok
+test_modified_demo_and_unknown_files_are_untouched (test_organizer.TestOrganizerCommands) ... ok
+test_no_marker_no_changes (test_organizer.TestOrganizerCommands) ... ok
+test_preview_does_not_move_anything (test_organizer.TestOrganizerCommands) ... ok
+test_reject_replacement_by_hard_link (test_organizer.TestOrganizerCommands) ... ok
+test_reversible_only_after_confirmation (test_organizer.TestOrganizerCommands) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.257s
+
+OK
+
+---- notes ----
+test_checked_import_is_atomic_and_export_can_restore (test_notes.TestNotesHTTP) ... ok
+test_create_persists_across_restart (test_notes.TestNotesHTTP) ... ok
+test_edit_conflicts_and_delete (test_notes.TestNotesHTTP) ... ok
+test_no_filesystem_browsing (test_notes.TestNotesHTTP) ... ok
+test_reject_foreign_origins_hosts_and_bad_content (test_notes.TestNotesHTTP) ... ok
+test_search_content_title_or_tag (test_notes.TestNotesHTTP) ... ok
+test_validation_leaves_original_intact (test_notes.TestNotesHTTP) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.540s
+
+OK
+
+---- shiye ----
+test_opt_out_and_stale_write (test_saved_progress.SavedProgressTest.test_opt_out_and_stale_write) ... ok
+test_reopen_switch_and_logout (test_saved_progress.SavedProgressTest.test_reopen_switch_and_logout) ... ok
+test_temporary_and_missing_verified_identity (test_saved_progress.SavedProgressTest.test_temporary_and_missing_verified_identity) ... ok
+test_access_gates_require_manual_resume (test_follow_tasks.Tasks.test_access_gates_require_manual_resume) ... ok
+test_append_overlap_and_update (test_follow_tasks.Tasks.test_append_overlap_and_update) ... ok
+test_bili_page_remainders_progress_and_end (test_follow_tasks.Tasks.test_bili_page_remainders_progress_and_end) ... ok
+test_corruption_account_switch_and_disk_full (test_follow_tasks.Tasks.test_corruption_account_switch_and_disk_full) ... ok
+test_fifo_paused_partial_restart_and_safe_storage (test_follow_tasks.Tasks.test_fifo_paused_partial_restart_and_safe_storage) ... ok
+test_history_end_and_duplicate_page_remainder (test_follow_tasks.Tasks.test_history_end_and_duplicate_page_remainder) ... ok
+test_paused_replace_ignores_late_completion (test_follow_tasks.Tasks.test_paused_replace_ignores_late_completion) ... ok
+test_scope_validation_nonce_and_epoch (test_follow_tasks.Tasks.test_scope_validation_nonce_and_epoch) ... ok
+test_xhs_legacy_and_video_filter (test_follow_tasks.Tasks.test_xhs_legacy_and_video_filter) ... ok
+test_zh_fallback_retry_with_quota_and_dedup (test_follow_tasks.Tasks.test_zh_fallback_retry_with_quota_and_dedup) ... ok
+test_zh_latest_combines_both_feeds_and_ignores_order (test_follow_tasks.Tasks.test_zh_latest_combines_both_feeds_and_ignores_order) ... ok
+test_zh_only_failed_page_and_expired_cursor (test_follow_tasks.Tasks.test_zh_only_failed_page_and_expired_cursor) ... ok
+test_zh_unverified_account_cannot_restore (test_follow_tasks.Tasks.test_zh_unverified_account_cannot_restore) ... ok
+test_background_recovery_never_retries_verification_or_a_second_timeout (test_bing_window.SessionTests.test_background_recovery_never_retries_verification_or_a_second_timeout) ... ok
+test_duplicate_results_retry_reloads_without_advancing (test_bing_window.SessionTests.test_duplicate_results_retry_reloads_without_advancing) ... ok
+test_follow_same_tab_and_retry_already_loaded_page (test_bing_window.SessionTests.test_follow_same_tab_and_retry_already_loaded_page) ... ok
+test_interrupted_next_page_recovers_once_at_same_position (test_bing_window.SessionTests.test_interrupted_next_page_recovers_once_at_same_position) ... ok
+test_invalid_or_unrelated_requests_cannot_open_a_window (test_bing_window.SessionTests.test_invalid_or_unrelated_requests_cannot_open_a_window) ... ok
+test_reject_changed_query_or_external_page_before_reading (test_bing_window.SessionTests.test_reject_changed_query_or_external_page_before_reading) ... ok
+test_replay_and_missing_page_number_rejected (test_bing_window.SessionTests.test_replay_and_missing_page_number_rejected) ... ok
+test_resume_expired_tab_uses_new_next_link_and_skips_first_page (test_bing_window.SessionTests.test_resume_expired_tab_uses_new_next_link_and_skips_first_page) ... ok
+test_session_bound_to_query_and_cursor (test_bing_window.SessionTests.test_session_bound_to_query_and_cursor) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.126s
+
+OK
+
+---- ui-notes ----
+Edge 159.0.4402.78
+desktop and starter contents OK
+invalid title, draft preservation, create, Ctrl+S, reload, edit OK
+search, no match, tag filter OK
+export, delete, dedup import OK
+mobile navigation, create, narrow layout OK
+PASS
+
+---- ui-shiye ----
+PASS author state, manual prefill, page, selection, scroll, empty results
+PASS background work, shared loading, independent limits, filter and selections
+PASS extraction isolation, links, stop/resume, refresh
+
+---- exercise ----
+organizer lite installed / pause / MATCH / tests passed / T2 ready
+notes professional installed / pause / MATCH / tests passed / T2 ready
+
+---- discovery ----
+{'result': 'VERIFIED', 'issues': [], 'managed': 50, 'scope': 'project'}
+codex-cli 0.180.0
+
+error count 0
+[('dev-architecture', 'repo', True), ('dev-context', 'repo', True), ('dev-flow', 'repo', True), ('dev-git', 'repo', True), ('dev-implement', 'repo', True), ('dev-init', 'repo', True), ('dev-maintain', 'repo', True), ('dev-plan', 'repo', True), ('dev-qa', 'repo', True), ('dev-release', 'repo', True), ('dev-requirements', 'repo', True), ('dev-review', 'repo', True), ('dev-status', 'repo', True)]
+
+---- manual ----
+PASS Edge 159.0.4402.78 desktop / 390px / 320px / navigation / search / matrix / prompt / copy event / report

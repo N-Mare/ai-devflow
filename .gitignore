@@ -1,0 +1,10 @@
+# Keep machine-specific installation records and runtime state local.
+/AI-DevFlow-全局安装验收.md
+/.ai/state/
+/.devflow-managed/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store

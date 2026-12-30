@@ -1,0 +1,7 @@
+# Preserve the exact payload bytes checked by the installer and release manifest.
+ai-devflow/** -text
+*.zip binary
+/*.md text eol=lf
+/*.sha256 text eol=lf
+/.gitignore text eol=lf
+/.gitattributes text eol=lf

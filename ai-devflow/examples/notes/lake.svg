@@ -1,0 +1,26 @@
+<svg viewBox="0 0 1000 160" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e0eee5"/><stop offset="1" stop-color="#fff4d9"/></linearGradient>
+ <linearGradient id="mist" x2="0" y2="1"><stop stop-color="#96bcb3"/><stop offset="1" stop-color="#dfebe1"/></linearGradient>
+ <linearGradient id="forest" x2="0" y2="1"><stop stop-color="#438e86"/><stop offset="1" stop-color="#93c6b6"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#c7e1d7"/><stop offset="1" stop-color="#72b2a7"/></linearGradient>
+ <path id="fir" fill="#195a54" d="m0 0 -4 12 2 -1 -4 9 3 -1 -5 10 3 -1 -4 10 9 -1 8 1 -4 -10 4 1 -5 -10 3 1 -4 -9 2 1Z"/>
+ <g id="grove"><use href="#fir"/><use href="#fir" transform="translate(11 -15) scale(1.25)"/><use href="#fir" transform="translate(24 7) scale(.7)"/><use href="#fir" transform="translate(34 -9) scale(1.3)"/><use href="#fir" transform="translate(45 5) scale(.85)"/></g>
+ <filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<rect width="1000" height="160" fill="url(#sky)"/><circle cx="678" cy="51" r="28" fill="#f6bb62"/>
+<path fill="url(#mist)" d="M0 79 Q70 49 112 50T210 63L271 31 298 38 316 29 355 47 380 57 408 56 480 78 520 74 541 68 560 74 585 66 612 64 651 78 665 79 740 40 767 44 800 22 824 10 849 19 875 26 897 39 910 40 952 59 1000 49V136H0Z"/>
+<path fill="url(#forest)" d="M0 25L88 55 127 52 180 67 210 63 262 82 297 92 346 80 365 81 385 73 410 68 463 91 500 93 550 103 628 96 708 76 750 73 780 60 804 63 835 44 868 52 898 49 920 41 953 48 1000 29V140H0Z"/>
+<path fill="#458a80" d="M0 77C80 47 139 71 196 91L294 99 362 110 439 117H0ZM700 117Q766 97 837 89T1000 58V118Z"/>
+<path fill="url(#water)" d="M0 114H1000V160H0Z"/>
+<path d="M55 119H478M567 116H764M327 127H463M794 123H842M122 145H440M712 146H767M556 152H647" stroke="#f8f3d5" stroke-width="1.3" opacity=".73"/>
+<path d="M622 120h82m-55 3h43m-69 6h87m-66 7h33m-7 5h37m-54 6h23m-8 8h42" fill="none" stroke="#fff3c9" stroke-width="2"/>
+<path fill="#286b62" d="M0 42C87 52 116 87 186 106L296 121 355 129H0ZM1000 62L841 108 785 115 944 119 767 129H1000Z"/>
+<path fill="#195a54" d="M0 92Q64 96 118 126T241 149L252 160H0ZM1000 95Q931 110 916 127T803 150L756 160H1000Z"/>
+<use href="#grove" transform="translate(-4 37) scale(2.2)"/><use href="#grove" transform="translate(91 84) scale(1.45)"/><use href="#grove" transform="translate(152 113) scale(.8)"/><use href="#grove" transform="translate(185 136) scale(.48)"/>
+<use href="#grove" transform="translate(794 135) scale(.57)"/><use href="#grove" transform="translate(825 113) scale(1)"/><use href="#grove" transform="translate(869 99) scale(1.34)"/><use href="#grove" transform="translate(915 57) scale(2.1)"/>
+<path d="M452 42q7 -3 12 3 1 -7 9 -8m27 -7q6 -2 9 2 1 -4 7 -6m13 22q5 -2 8 2 2 -6 8 -6" stroke="#285d57" fill="none" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M534 131h47l-7 4h-35z" fill="#285d57"/><circle cx="557" cy="122" r="2.5" fill="#285d57"/>
+<path d="M557 124 553 132M561 127 541 140" stroke="#285d57" stroke-width="2.3"/><path d="M534 137h52" stroke="#d7eddd"/>
+<rect width="1000" height="160" opacity=".13" filter="url(#texture)"/>
+</svg>
